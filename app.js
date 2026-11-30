@@ -2266,35 +2266,35 @@ const VIDEO_CATEGORIES = [
 ];
 
 // B站兜底数据（由 GitHub Actions 每日自动更新，真实排行榜视频，每类3个，随机展示1个，均可播放）
-// 最后更新: 2026-11-29 02:55:22
+// 最后更新: 2026-11-30 03:15:51
 const FALLBACK_BILI_VIDEOS = {
   beauty: [
-    { bvid: 'BV1EjoXYwECL', title: '“请宿主做好准备”', author: 'Doki蟹泥泥', pic: 'https://i2.hdslb.com/bfs/archive/0492e08433ed30dae978dcfdbbbc656b3f949ccf.jpg', stats: { like: 382218, reply: 1025, favorite: 39665 } },
-    { bvid: 'BV1gwXrYMELR', title: '【小马宝莉｜海妖三姐妹】Abracadabra', author: 'llSHEEP-羊ll', pic: 'https://i1.hdslb.com/bfs/archive/41249f7252d92d08bcc74557315064cd397b249a.jpg', stats: { like: 291091, reply: 814, favorite: 64800 } },
+    { bvid: 'BV1EjoXYwECL', title: '“请宿主做好准备”', author: 'Doki蟹泥泥', pic: 'https://i2.hdslb.com/bfs/archive/0492e08433ed30dae978dcfdbbbc656b3f949ccf.jpg', stats: { like: 382216, reply: 1025, favorite: 39662 } },
+    { bvid: 'BV1gwXrYMELR', title: '【小马宝莉｜海妖三姐妹】Abracadabra', author: 'llSHEEP-羊ll', pic: 'https://i1.hdslb.com/bfs/archive/41249f7252d92d08bcc74557315064cd397b249a.jpg', stats: { like: 291103, reply: 814, favorite: 64807 } },
     { bvid: 'BV13uQrYzEMW', title: '眼睛不好请捐给有需要的人', author: '幺玖伍195', pic: 'https://i0.hdslb.com/bfs/archive/efea293810ad4f06305b0122050efd441167b656.jpg', stats: { like: 267269, reply: 2326, favorite: 9346 } },
   ],
   fashion: [
-    { bvid: 'BV1oWXNYjEr8', title: '意想不到的转场也是被我拍上了…', author: '白昼小熊', pic: 'https://i1.hdslb.com/bfs/archive/ee69586f135f37b0539b0da3f1ec96b42640c3a9.jpg', stats: { like: 222482, reply: 470, favorite: 33174 } },
-    { bvid: 'BV1UsoWYAEDX', title: '可露丽风？昭和冷漠萝莉？直井怜REI穿搭灵感2.0来了！', author: 'the_Adrianaloh', pic: 'https://i1.hdslb.com/bfs/archive/369ed9ae8c6d0a1c99db5e2b940404dbf0f97d0f.jpg', stats: { like: 91057, reply: 476, favorite: 26042 } },
+    { bvid: 'BV1oWXNYjEr8', title: '意想不到的转场也是被我拍上了…', author: '白昼小熊', pic: 'https://i1.hdslb.com/bfs/archive/ee69586f135f37b0539b0da3f1ec96b42640c3a9.jpg', stats: { like: 222482, reply: 470, favorite: 33175 } },
+    { bvid: 'BV1UsoWYAEDX', title: '可露丽风？昭和冷漠萝莉？直井怜REI穿搭灵感2.0来了！', author: 'the_Adrianaloh', pic: 'https://i1.hdslb.com/bfs/archive/369ed9ae8c6d0a1c99db5e2b940404dbf0f97d0f.jpg', stats: { like: 91059, reply: 476, favorite: 26042 } },
     { bvid: 'BV1pEZhY5EsD', title: '「水水」猫猫先起跳再说！', author: '彼岸的水坑-', pic: 'https://i2.hdslb.com/bfs/archive/650c8d6d5237c811fd39e875c545c2786f8cfd8e.jpg', stats: { like: 87314, reply: 306, favorite: 22452 } },
   ],
   game: [
-    { bvid: 'BV1GyZYYNErW', title: '我的世界克苏鲁全集：一口气看完', author: '这名玩家', pic: 'https://i1.hdslb.com/bfs/archive/1aa8b3a330458604faf74604d29cf3520983644c.jpg', stats: { like: 358258, reply: 3149, favorite: 761385 } },
-    { bvid: 'BV1eqZJYaESc', title: '“我花了5年一个人做的独立像素游戏4月17日就要上线啦！”', author: '换影循迹官方', pic: 'https://i2.hdslb.com/bfs/archive/622e3d9a5d3dd5bbe81eaf137a5adacf5597d432.jpg', stats: { like: 694217, reply: 4701, favorite: 129807 } },
-    { bvid: 'BV16io9YTEqH', title: '《崩坏：星穹铁道》动画短片：「那安息的长夜」', author: '崩坏星穹铁道', pic: 'https://i2.hdslb.com/bfs/archive/e1cf64a913adfc4f5270eb8d433fef3fa8ccc6ea.jpg', stats: { like: 519399, reply: 29562, favorite: 184045 } },
+    { bvid: 'BV1GyZYYNErW', title: '我的世界克苏鲁全集：一口气看完', author: '这名玩家', pic: 'https://i1.hdslb.com/bfs/archive/1aa8b3a330458604faf74604d29cf3520983644c.jpg', stats: { like: 358310, reply: 3150, favorite: 761424 } },
+    { bvid: 'BV1eqZJYaESc', title: '“我花了5年一个人做的独立像素游戏4月17日就要上线啦！”', author: '换影循迹官方', pic: 'https://i2.hdslb.com/bfs/archive/622e3d9a5d3dd5bbe81eaf137a5adacf5597d432.jpg', stats: { like: 694222, reply: 4703, favorite: 129799 } },
+    { bvid: 'BV16io9YTEqH', title: '《崩坏：星穹铁道》动画短片：「那安息的长夜」', author: '崩坏星穹铁道', pic: 'https://i2.hdslb.com/bfs/archive/e1cf64a913adfc4f5270eb8d433fef3fa8ccc6ea.jpg', stats: { like: 519429, reply: 29570, favorite: 184061 } },
   ],
   travel: [
-    { bvid: 'BV1dj1EzVE4L', title: '吓哭了！华山长空栈道是人爬的？和有山挑战天下第一奇险', author: '超Carry的柴西', pic: 'https://i1.hdslb.com/bfs/archive/c3a96b3c04ecd02d35004dbf886e0e0b77378ccf.jpg', stats: { like: 111373, reply: 6496, favorite: 29699 } },
+    { bvid: 'BV1dj1EzVE4L', title: '吓哭了！华山长空栈道是人爬的？和有山挑战天下第一奇险', author: '超Carry的柴西', pic: 'https://i1.hdslb.com/bfs/archive/c3a96b3c04ecd02d35004dbf886e0e0b77378ccf.jpg', stats: { like: 122007, reply: 6936, favorite: 32563 } },
   ],
   general: [
-    { bvid: 'BV1atse6EEfx', title: '当我用AI续写爱情公寓4关谷悠悠婚礼【AI全民制作人】', author: 'Nero_闪灵', pic: 'https://i2.hdslb.com/bfs/archive/00f04e06ef048d293285a43c8a901e4ecf30d525.jpg', stats: { like: 1260832, reply: 50838, favorite: 594332 } },
-    { bvid: 'BV11yyZzeET3', title: '“为人民服务”', author: '云南交警', pic: 'https://i0.hdslb.com/bfs/archive/979ba48b9935818bbb4ca61ac022f7b2392097a2.jpg', stats: { like: 555038, reply: 4248, favorite: 103860 } },
-    { bvid: 'BV13T1JzuEeJ', title: '刷新新地点~再三声明！选择中文和日文，无任何不良引导！！', author: '_小白大王_', pic: 'https://i0.hdslb.com/bfs/archive/8d5e28a7aa71d036372b42948ee3e78f6ae95300.jpg', stats: { like: 413830, reply: 5681, favorite: 112979 } },
+    { bvid: 'BV1atse6EEfx', title: '当我用AI续写爱情公寓4关谷悠悠婚礼【AI全民制作人】', author: 'Nero_闪灵', pic: 'https://i2.hdslb.com/bfs/archive/00f04e06ef048d293285a43c8a901e4ecf30d525.jpg', stats: { like: 1301250, reply: 51660, favorite: 613032 } },
+    { bvid: 'BV11yyZzeET3', title: '“为人民服务”', author: '云南交警', pic: 'https://i0.hdslb.com/bfs/archive/979ba48b9935818bbb4ca61ac022f7b2392097a2.jpg', stats: { like: 598761, reply: 4625, favorite: 113062 } },
+    { bvid: 'BV13T1JzuEeJ', title: '刷新新地点~再三声明！选择中文和日文，无任何不良引导！！', author: '_小白大王_', pic: 'https://i0.hdslb.com/bfs/archive/8d5e28a7aa71d036372b42948ee3e78f6ae95300.jpg', stats: { like: 518612, reply: 7151, favorite: 146051 } },
   ],
 };
 
 // 抖音兜底数据（由 GitHub Actions 每日自动更新，真实热门视频，每类3个，随机展示1个）
-// 最后更新: 2026-11-29 02:55:43
+// 最后更新: 2026-11-30 03:16:12
 const FALLBACK_DOUYIN_VIDEOS = {
   beauty: [
     { vid: '7711326402368746088', title: '陈泽老师不长这样 陈泽古风小生 #陈泽 #表情包仿妆 #仿妆#陈泽古风 #古泽', author: '叫我郑朕朕', stats: { like: 122342, reply: 2337, favorite: 50620 } },
@@ -2306,12 +2306,12 @@ const FALLBACK_DOUYIN_VIDEOS = {
     { vid: '7712285203906161849', title: '#网络交友需谨慎 #微信聊天记录 刚认识一天前面打游戏的的时候真感觉不是同一个人所以才让她发条语音', author: 'b', stats: { like: 1055, reply: 1187, favorite: 670 } },
   ],
   travel: [
-    { vid: '7713190737835834979', title: '广东亲戚，又食又拎 #粤语 #日常vlog', author: '阿水🐳', stats: { like: 7237, reply: 364, favorite: 550 } },
+    { vid: '7712492721458449270', title: '油画在沙发上 喜欢我？ 那很正常啊～ 哈哈哈#画家孙天骄 #御姐 #纯欲天花板 #inmyfeeling #日常vlog', author: '画家孙天骄😇12.12三百万粉丝庆典', stats: { like: 58066, reply: 486, favorite: 25594 } },
   ],
   general: [
-    { vid: '7711945292651793699', title: '4999米，他们跳进一座失联的孤城【汶川15勇士】 2008年5月，茂县成了"孤岛"：路断、电断、通讯断、水断，直升机6', author: '温steven dunn', stats: { like: 1004099, reply: 8780, favorite: 113413 } },
-    { vid: '7712766662272945471', title: '小蝌蚪的换胃思考 #搞笑动物解说 #动物世界', author: '老王动物园', stats: { like: 199395, reply: 7176, favorite: 176082 } },
-    { vid: '7713139032527652534', title: '我啵狗面人心，10.9号捡到的它， 大家帮忙取个名字吧#张啵啵 #养个毛孩子 #吸猫体质 #宠物的宠物 #狗狗', author: '张啵啵', stats: { like: 205966, reply: 1660, favorite: 24664 } },
+    { vid: '7713133002042415610', title: '订婚宴我俩就这么跳#订婚 #维汉夫妻 #奶龙捧腹大笑', author: '蒙蒙李💥', stats: { like: 776633, reply: 6186, favorite: 64869 } },
+    { vid: '7713134440277678438', title: '#洗碗烦恼终结者 #厨房必备神器', author: '聪聪', stats: { like: 24605, reply: 2562, favorite: 187519 } },
+    { vid: '7712492721458449270', title: '油画在沙发上 喜欢我？ 那很正常啊～ 哈哈哈#画家孙天骄 #御姐 #纯欲天花板 #inmyfeeling #日常vlog', author: '画家孙天骄😇12.12三百万粉丝庆典', stats: { like: 58066, reply: 486, favorite: 25594 } },
   ],
 };
 
