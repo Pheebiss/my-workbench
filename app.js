@@ -2266,39 +2266,38 @@ const VIDEO_CATEGORIES = [
 ];
 
 // B站兜底数据（由 GitHub Actions 每日自动更新，真实排行榜视频，每类3个，随机展示1个，均可播放）
-// 最后更新: 2026-12-02 17:20:12
+// 最后更新: 2026-12-03 21:25:36
 const FALLBACK_BILI_VIDEOS = {
   beauty: [
-    { bvid: 'BV1EjoXYwECL', title: '“请宿主做好准备”', author: 'Doki蟹泥泥', pic: 'https://i2.hdslb.com/bfs/archive/0492e08433ed30dae978dcfdbbbc656b3f949ccf.jpg', stats: { like: 382217, reply: 1025, favorite: 39653 } },
-    { bvid: 'BV1gwXrYMELR', title: '【小马宝莉｜海妖三姐妹】Abracadabra', author: 'llSHEEP-羊ll', pic: 'https://i1.hdslb.com/bfs/archive/41249f7252d92d08bcc74557315064cd397b249a.jpg', stats: { like: 291117, reply: 814, favorite: 64799 } },
+    { bvid: 'BV1EjoXYwECL', title: '“请宿主做好准备”', author: 'Doki蟹泥泥', pic: 'https://i2.hdslb.com/bfs/archive/0492e08433ed30dae978dcfdbbbc656b3f949ccf.jpg', stats: { like: 382216, reply: 1025, favorite: 39652 } },
+    { bvid: 'BV1gwXrYMELR', title: '【小马宝莉｜海妖三姐妹】Abracadabra', author: 'llSHEEP-羊ll', pic: 'https://i1.hdslb.com/bfs/archive/41249f7252d92d08bcc74557315064cd397b249a.jpg', stats: { like: 291120, reply: 814, favorite: 64798 } },
     { bvid: 'BV13uQrYzEMW', title: '眼睛不好请捐给有需要的人', author: '幺玖伍195', pic: 'https://i0.hdslb.com/bfs/archive/efea293810ad4f06305b0122050efd441167b656.jpg', stats: { like: 267271, reply: 2326, favorite: 9346 } },
   ],
   fashion: [
-    { bvid: 'BV1oWXNYjEr8', title: '意想不到的转场也是被我拍上了…', author: '白昼小熊', pic: 'https://i1.hdslb.com/bfs/archive/ee69586f135f37b0539b0da3f1ec96b42640c3a9.jpg', stats: { like: 222487, reply: 470, favorite: 33169 } },
-    { bvid: 'BV1UsoWYAEDX', title: '可露丽风？昭和冷漠萝莉？直井怜REI穿搭灵感2.0来了！', author: 'the_Adrianaloh', pic: 'https://i1.hdslb.com/bfs/archive/369ed9ae8c6d0a1c99db5e2b940404dbf0f97d0f.jpg', stats: { like: 91066, reply: 476, favorite: 26039 } },
-    { bvid: 'BV1pEZhY5EsD', title: '「水水」猫猫先起跳再说！', author: '彼岸的水坑-', pic: 'https://i2.hdslb.com/bfs/archive/650c8d6d5237c811fd39e875c545c2786f8cfd8e.jpg', stats: { like: 87317, reply: 306, favorite: 22450 } },
+    { bvid: 'BV1oWXNYjEr8', title: '意想不到的转场也是被我拍上了…', author: '白昼小熊', pic: 'https://i1.hdslb.com/bfs/archive/ee69586f135f37b0539b0da3f1ec96b42640c3a9.jpg', stats: { like: 222489, reply: 470, favorite: 33170 } },
+    { bvid: 'BV1UsoWYAEDX', title: '可露丽风？昭和冷漠萝莉？直井怜REI穿搭灵感2.0来了！', author: 'the_Adrianaloh', pic: 'https://i1.hdslb.com/bfs/archive/369ed9ae8c6d0a1c99db5e2b940404dbf0f97d0f.jpg', stats: { like: 91066, reply: 476, favorite: 26040 } },
+    { bvid: 'BV1pEZhY5EsD', title: '「水水」猫猫先起跳再说！', author: '彼岸的水坑-', pic: 'https://i2.hdslb.com/bfs/archive/650c8d6d5237c811fd39e875c545c2786f8cfd8e.jpg', stats: { like: 87317, reply: 306, favorite: 22449 } },
   ],
   game: [
-    { bvid: 'BV1GyZYYNErW', title: '我的世界克苏鲁全集：一口气看完', author: '这名玩家', pic: 'https://i1.hdslb.com/bfs/archive/1aa8b3a330458604faf74604d29cf3520983644c.jpg', stats: { like: 358357, reply: 3153, favorite: 761445 } },
-    { bvid: 'BV1eqZJYaESc', title: '“我花了5年一个人做的独立像素游戏4月17日就要上线啦！”', author: '换影循迹官方', pic: 'https://i2.hdslb.com/bfs/archive/622e3d9a5d3dd5bbe81eaf137a5adacf5597d432.jpg', stats: { like: 694234, reply: 4710, favorite: 129789 } },
-    { bvid: 'BV16io9YTEqH', title: '《崩坏：星穹铁道》动画短片：「那安息的长夜」', author: '崩坏星穹铁道', pic: 'https://i2.hdslb.com/bfs/archive/e1cf64a913adfc4f5270eb8d433fef3fa8ccc6ea.jpg', stats: { like: 519482, reply: 29585, favorite: 184079 } },
+    { bvid: 'BV1GyZYYNErW', title: '我的世界克苏鲁全集：一口气看完', author: '这名玩家', pic: 'https://i1.hdslb.com/bfs/archive/1aa8b3a330458604faf74604d29cf3520983644c.jpg', stats: { like: 358375, reply: 3153, favorite: 761452 } },
+    { bvid: 'BV1eqZJYaESc', title: '“我花了5年一个人做的独立像素游戏4月17日就要上线啦！”', author: '换影循迹官方', pic: 'https://i2.hdslb.com/bfs/archive/622e3d9a5d3dd5bbe81eaf137a5adacf5597d432.jpg', stats: { like: 694244, reply: 4713, favorite: 129787 } },
+    { bvid: 'BV16io9YTEqH', title: '《崩坏：星穹铁道》动画短片：「那安息的长夜」', author: '崩坏星穹铁道', pic: 'https://i2.hdslb.com/bfs/archive/e1cf64a913adfc4f5270eb8d433fef3fa8ccc6ea.jpg', stats: { like: 519492, reply: 29586, favorite: 184078 } },
   ],
   travel: [
-    { bvid: 'BV159ykzGECh', title: '我真的只是在徒步而已', author: '卯月Utsuki', pic: 'https://i2.hdslb.com/bfs/archive/87cb39d0d4f4f8431bcd66177dcea7881e3d2b81.jpg', stats: { like: 151521, reply: 2106, favorite: 57505 } },
-    { bvid: 'BV1wc1jz2E4P', title: '💜“𝗧𝗵𝗶𝘀 𝗶𝘀 𝗺𝗲!”💜【迪士尼｜动画女主混剪】', author: '白日妄想家', pic: 'https://i1.hdslb.com/bfs/archive/a4867b8fbf276ccf8876b28d73cce2b52ecc499d.jpg', stats: { like: 47343, reply: 613, favorite: 12325 } },
+    { bvid: 'BV1LP1YzUEYc', title: '我进厂打工了！体验欧洲蓝领工人！一天工作！福利待遇怎么样？工作餐吃什么？', author: 'HOLA小测佬', pic: 'https://i2.hdslb.com/bfs/archive/0168b5568096815f9c6eb43ca481c1af654b60b6.jpg', stats: { like: 36627, reply: 8083, favorite: 12030 } },
   ],
   general: [
-    { bvid: 'BV13T1JzuEeJ', title: '刷新新地点~再三声明！选择中文和日文，无任何不良引导！！', author: '_小白大王_', pic: 'https://i0.hdslb.com/bfs/archive/8d5e28a7aa71d036372b42948ee3e78f6ae95300.jpg', stats: { like: 652410, reply: 8806, favorite: 192562 } },
-    { bvid: 'BV15Q1WzRENh', title: '《下一个是谁》第七季（6）', author: '徐大虾咯', pic: 'https://i0.hdslb.com/bfs/archive/9eb5964d351a6ef110821c4474beb6bfb2016e8a.jpg', stats: { like: 410861, reply: 36899, favorite: 175271 } },
-    { bvid: 'BV13f12zEERX', title: '《你大爷还是你大爷》【bilibili次元干杯】', author: 'IPx的粉红豹', pic: 'https://i1.hdslb.com/bfs/archive/c92b227a86a109e17887a734bee6cc0af97d840c.jpg', stats: { like: 400667, reply: 9120, favorite: 28564 } },
+    { bvid: 'BV13f12zEERX', title: '《你大爷还是你大爷》【bilibili次元干杯】', author: 'IPx的粉红豹', pic: 'https://i1.hdslb.com/bfs/archive/c92b227a86a109e17887a734bee6cc0af97d840c.jpg', stats: { like: 432663, reply: 9888, favorite: 31419 } },
+    { bvid: 'BV1oa1SzYESK', title: '《绝区零》知更鸟角色展示 | 幕间飞行', author: '绝区零', pic: 'https://i1.hdslb.com/bfs/archive/dd39e719c9797f8737fa053a74a6663a7aefa649.jpg', stats: { like: 324962, reply: 15047, favorite: 75097 } },
+    { bvid: 'BV1Mr1ezGEva', title: '《我乘着风飞过来》素不相识的网友一人一句', author: '别叫我虚哥up', pic: 'https://i2.hdslb.com/bfs/archive/6af0e747f99856408b166fbdaf1aaa70f074a9d1.jpg', stats: { like: 300999, reply: 6899, favorite: 86592 } },
   ],
 };
 
 // 抖音兜底数据（由 GitHub Actions 每日自动更新，真实热门视频，每类3个，随机展示1个）
-// 最后更新: 2026-12-02 17:20:32
+// 最后更新: 2026-12-03 21:25:57
 const FALLBACK_DOUYIN_VIDEOS = {
   beauty: [
-    { vid: '7711326402368746088', title: '陈泽老师不长这样 陈泽古风小生 #陈泽 #表情包仿妆 #仿妆#陈泽古风 #古泽', author: '叫我郑朕朕', stats: { like: 122342, reply: 2337, favorite: 50620 } },
+    { vid: '7712885512944905723', title: '#李钟硕新剧 #始于颜值陷于演技 #柔刚并济的角色魅力', author: '糖糖爱熬夜', stats: { like: 19307, reply: 870, favorite: 3811 } },
   ],
   fashion: [
     { vid: '7712419041138265380', title: '74岁仍保持精致的妈妈让我明白： 不要小看每时每刻都精致的女人，好运是不会落到颓废的人身上的。#精致妈妈 #穿搭 #银发', author: '一姐刘一', stats: { like: 3378, reply: 283, favorite: 1068 } },
@@ -2307,12 +2306,12 @@ const FALLBACK_DOUYIN_VIDEOS = {
     { vid: '7712285203906161849', title: '#网络交友需谨慎 #微信聊天记录 刚认识一天前面打游戏的的时候真感觉不是同一个人所以才让她发条语音', author: 'b', stats: { like: 1055, reply: 1187, favorite: 670 } },
   ],
   travel: [
-    { vid: '7713514437802509546', title: '网紅打卡台湾小吃（肉圓）每天限量卖2000个#街坊认可的老味道 #有名的地方特色小吃 #百年传承特色小吃 @星辰哥 @小', author: 'Yamamoto', stats: { like: 1057, reply: 149, favorite: 263 } },
+    { vid: '7715104883321441536', title: '#媒体原创 天气现转折！中东部大范围雨雪将上线 据中央气象台预报，受较强冷空气影响，4日至8日，我国中东部将出现大范围雨', author: '爱济南新闻客户端', stats: { like: 505, reply: 2, favorite: 32 } },
   ],
   general: [
-    { vid: '7712791315788103611', title: '《小猫差评多，销量依然高》 #动物的迷惑行为', author: '撸不过喵', stats: { like: 302879, reply: 10545, favorite: 495869 } },
-    { vid: '7712668487227678281', title: '你对我的占有欲太低了 我很失望', author: 'VIKI我的浈👼', stats: { like: 324007, reply: 2811, favorite: 218075 } },
-    { vid: '7713443538536841444', title: '我不行了姐妹们，真不是我想乱看啊🙀🙀🙀怎么帅成这样#黄景瑜黄景瑜黄景瑜 #启镜GT7代言人黄景瑜', author: 'Sunflower～🐋', stats: { like: 36399, reply: 3885, favorite: 93751 } },
+    { vid: '7713546556650362362', title: '请接收这份表白🥰 #TF家族练习生 陈奕恒 陈浚铭', author: 'TF家族', stats: { like: 922064, reply: 165881, favorite: 187425 } },
+    { vid: '7713599218883032249', title: '扑通 扑通 扑通 扑通  #aespa #æspa #热点趋势策划人 #今年圣诞我选小红裙', author: 'aespa', stats: { like: 1112036, reply: 5104, favorite: 96891 } },
+    { vid: '7713166189643500834', title: '隐秘的危险 #陈翔六点半', author: '陈翔六点半', stats: { like: 929133, reply: 8309, favorite: 61846 } },
   ],
 };
 
