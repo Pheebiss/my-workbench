@@ -2266,53 +2266,54 @@ const VIDEO_CATEGORIES = [
 ];
 
 // B站兜底数据（由 GitHub Actions 每日自动更新，真实排行榜视频，每类3个，随机展示1个，均可播放）
-// 最后更新: 2026-12-10 10:15:49
+// 最后更新: 2026-12-11 11:28:43
 const FALLBACK_BILI_VIDEOS = {
   beauty: [
-    { bvid: 'BV1EjoXYwECL', title: '“请宿主做好准备”', author: 'Doki蟹泥泥', pic: 'https://i2.hdslb.com/bfs/archive/0492e08433ed30dae978dcfdbbbc656b3f949ccf.jpg', stats: { like: 382217, reply: 1025, favorite: 39638 } },
-    { bvid: 'BV1gwXrYMELR', title: '【小马宝莉｜海妖三姐妹】Abracadabra', author: 'llSHEEP-羊ll', pic: 'https://i1.hdslb.com/bfs/archive/41249f7252d92d08bcc74557315064cd397b249a.jpg', stats: { like: 291150, reply: 813, favorite: 64786 } },
-    { bvid: 'BV13uQrYzEMW', title: '眼睛不好请捐给有需要的人', author: '幺玖伍195', pic: 'https://i0.hdslb.com/bfs/archive/efea293810ad4f06305b0122050efd441167b656.jpg', stats: { like: 267278, reply: 2324, favorite: 9350 } },
+    { bvid: 'BV1xdCtzDEXP', title: '闺蜜，这是你喜欢的中式妆吗？', author: '婷婷与芃芃', pic: '//i2.hdslb.com/bfs/archive/1a46a2dc328bb76b06bffff8995ee10739d133d1.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
+    { bvid: 'BV1hk5k6yE1z', title: '超详细全流程步骤拆解！日常全妆教程（新老手皆宜版）', author: '姜乘澜', pic: '//i1.hdslb.com/bfs/archive/844d18e571fa51fcaf5cbec859530c5d831b9363.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
+    { bvid: '', title: '毛戈平的化妆课', author: '大渔大师课', pic: 'https://archive.biliimg.com/bfs/archive/746ddede613a89824efe59abe51c61460de8c3f2.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
   ],
   fashion: [
-    { bvid: 'BV1oWXNYjEr8', title: '意想不到的转场也是被我拍上了…', author: '白昼小熊', pic: 'https://i1.hdslb.com/bfs/archive/ee69586f135f37b0539b0da3f1ec96b42640c3a9.jpg', stats: { like: 222510, reply: 470, favorite: 33173 } },
-    { bvid: 'BV1UsoWYAEDX', title: '可露丽风？昭和冷漠萝莉？直井怜REI穿搭灵感2.0来了！', author: 'the_Adrianaloh', pic: 'https://i1.hdslb.com/bfs/archive/369ed9ae8c6d0a1c99db5e2b940404dbf0f97d0f.jpg', stats: { like: 91079, reply: 478, favorite: 26040 } },
-    { bvid: 'BV1pEZhY5EsD', title: '「水水」猫猫先起跳再说！', author: '彼岸的水坑-', pic: 'https://i2.hdslb.com/bfs/archive/650c8d6d5237c811fd39e875c545c2786f8cfd8e.jpg', stats: { like: 87321, reply: 305, favorite: 22443 } },
+    { bvid: 'BV1SqCYzMEZN', title: '《宇宙级运动员》', author: '伤心欲茄222', pic: 'https://i0.hdslb.com/bfs/archive/71f58fca6a0b58dc18f4219eaf28c9962b828d4c.jpg', stats: { like: 243015, reply: 3502, favorite: 12924 } },
+    { bvid: 'BV1EVC7zzEFw', title: '《无礼治无理》1-4合集【AI月月抢位赛】', author: '疯狂AI阁', pic: 'https://i0.hdslb.com/bfs/archive/06ce0e5ebcc81aca153653fbf1496d2c3fc654c4.jpg', stats: { like: 148574, reply: 1659, favorite: 71686 } },
+    { bvid: 'BV1NNkfzPEdi', title: '什么？宗门师兄师姐为守护小师妹，全国各地飞来开启最强形态', author: '良田田田', pic: 'https://i1.hdslb.com/bfs/archive/e9e0789dcb5effa693ccaf48d18687e4520ce1e8.jpg', stats: { like: 163498, reply: 4378, favorite: 47484 } },
   ],
   game: [
-    { bvid: 'BV1GyZYYNErW', title: '我的世界克苏鲁全集：一口气看完', author: '这名玩家', pic: 'https://i1.hdslb.com/bfs/archive/1aa8b3a330458604faf74604d29cf3520983644c.jpg', stats: { like: 358547, reply: 3114, favorite: 761554 } },
-    { bvid: 'BV1eqZJYaESc', title: '“我花了5年一个人做的独立像素游戏4月17日就要上线啦！”', author: '换影循迹官方', pic: 'https://i2.hdslb.com/bfs/archive/622e3d9a5d3dd5bbe81eaf137a5adacf5597d432.jpg', stats: { like: 694270, reply: 4663, favorite: 129764 } },
-    { bvid: 'BV16io9YTEqH', title: '《崩坏：星穹铁道》动画短片：「那安息的长夜」', author: '崩坏星穹铁道', pic: 'https://i2.hdslb.com/bfs/archive/e1cf64a913adfc4f5270eb8d433fef3fa8ccc6ea.jpg', stats: { like: 519613, reply: 29537, favorite: 184116 } },
+    { bvid: 'BV1GyZYYNErW', title: '我的世界克苏鲁全集：一口气看完', author: '这名玩家', pic: 'https://i1.hdslb.com/bfs/archive/1aa8b3a330458604faf74604d29cf3520983644c.jpg', stats: { like: 358579, reply: 3116, favorite: 761561 } },
+    { bvid: 'BV1eqZJYaESc', title: '“我花了5年一个人做的独立像素游戏4月17日就要上线啦！”', author: '换影循迹官方', pic: 'https://i2.hdslb.com/bfs/archive/622e3d9a5d3dd5bbe81eaf137a5adacf5597d432.jpg', stats: { like: 694273, reply: 4665, favorite: 129761 } },
+    { bvid: 'BV16io9YTEqH', title: '《崩坏：星穹铁道》动画短片：「那安息的长夜」', author: '崩坏星穹铁道', pic: 'https://i2.hdslb.com/bfs/archive/e1cf64a913adfc4f5270eb8d433fef3fa8ccc6ea.jpg', stats: { like: 519622, reply: 29539, favorite: 184123 } },
   ],
   travel: [
-    { bvid: 'BV1sF1rzWERJ', title: '网络热传生物鉴定 第66期', author: '无穷小亮的科普日常', pic: 'https://i1.hdslb.com/bfs/archive/e35f8ab8919b122ee07846759a6e11ac055cbe52.jpg', stats: { like: 359773, reply: 23748, favorite: 34272 } },
-    { bvid: 'BV1yUkmzPEwR', title: '“生活没变好，但这些瞬间一直在”', author: '唯美风景线', pic: 'https://i0.hdslb.com/bfs/archive/b896b1394f742552217748e098e5cb2bb785b7d6.jpg', stats: { like: 75123, reply: 1093, favorite: 18935 } },
+    { bvid: 'BV1uPCvzzEGC', title: '沈腾·斯内普在霍格沃茨的第一堂课', author: '岩罗Crv', pic: 'https://i2.hdslb.com/bfs/archive/ce7369b28d2107cb813849df6fdcc08b6ddc59bb.jpg', stats: { like: 708214, reply: 18299, favorite: 250614 } },
+    { bvid: 'BV1iRkXzeEEz', title: 'Super idol 又见面了🤣🫂', author: 'ishowspeedsui', pic: 'https://i0.hdslb.com/bfs/archive/d72695c9465acea1ba9c74a41147c87574a63962.jpg', stats: { like: 456437, reply: 9667, favorite: 32663 } },
+    { bvid: 'BV1YvkSzDENs', title: '被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】', author: '至冬zhidong', pic: 'https://i2.hdslb.com/bfs/archive/6653a075254b1ae899ff9195e29117a74ce43bc8.jpg', stats: { like: 320049, reply: 15910, favorite: 133670 } },
   ],
   general: [
-    { bvid: 'BV1uPCvzzEGC', title: '沈腾·斯内普在霍格沃茨的第一堂课', author: '岩罗Crv', pic: 'https://i2.hdslb.com/bfs/archive/ce7369b28d2107cb813849df6fdcc08b6ddc59bb.jpg', stats: { like: 440016, reply: 12575, favorite: 144498 } },
-    { bvid: 'BV1iRkXzeEEz', title: 'Super idol 又见面了🤣🫂', author: 'ishowspeedsui', pic: 'https://i0.hdslb.com/bfs/archive/d72695c9465acea1ba9c74a41147c87574a63962.jpg', stats: { like: 410195, reply: 9487, favorite: 28024 } },
-    { bvid: 'BV1QWkXzdEAe', title: '《无限大》游戏内容介绍', author: '无限大', pic: 'https://i1.hdslb.com/bfs/archive/4d011c19282e3634ef04489f5f75f4fab41e5bdf.jpg', stats: { like: 267163, reply: 41091, favorite: 136615 } },
+    { bvid: 'BV1uPCvzzEGC', title: '沈腾·斯内普在霍格沃茨的第一堂课', author: '岩罗Crv', pic: 'https://i2.hdslb.com/bfs/archive/ce7369b28d2107cb813849df6fdcc08b6ddc59bb.jpg', stats: { like: 708214, reply: 18299, favorite: 250614 } },
+    { bvid: 'BV1iRkXzeEEz', title: 'Super idol 又见面了🤣🫂', author: 'ishowspeedsui', pic: 'https://i0.hdslb.com/bfs/archive/d72695c9465acea1ba9c74a41147c87574a63962.jpg', stats: { like: 456437, reply: 9667, favorite: 32663 } },
+    { bvid: 'BV1YvkSzDENs', title: '被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】', author: '至冬zhidong', pic: 'https://i2.hdslb.com/bfs/archive/6653a075254b1ae899ff9195e29117a74ce43bc8.jpg', stats: { like: 320049, reply: 15910, favorite: 133670 } },
   ],
 };
 
 // 抖音兜底数据（由 GitHub Actions 每日自动更新，真实热门视频，每类3个，随机展示1个）
-// 最后更新: 2026-12-10 10:16:15
+// 最后更新: 2026-12-11 11:29:21
 const FALLBACK_DOUYIN_VIDEOS = {
   beauty: [
     { vid: '7712885512944905723', title: '#李钟硕新剧 #始于颜值陷于演技 #柔刚并济的角色魅力', author: '糖糖爱熬夜', stats: { like: 19307, reply: 870, favorite: 3811 } },
   ],
   fashion: [
-    { vid: '7716150309894103225', title: '#演唱会ootd', author: 'uu', stats: { like: 14354, reply: 484, favorite: 7332 } },
+    { vid: '7717307540106677531', title: '喜欢白色还是粉色？ #短裙aoa #扩胸运动 #摇一摇 #扭跨 #今日ootd', author: '小熊噗噗ˇ', stats: { like: 1391, reply: 79, favorite: 878 } },
   ],
   game: [
     { vid: '7717351707768803136', title: '唉我看这段还是觉得很搞笑么 T3欧巴是个好人呀 #t3xture #GenG #GenG无畏契约 #无畏巡回 #厦门源能', author: '栗子菌 Lizijun', stats: { like: 7361, reply: 117, favorite: 1612 } },
   ],
   travel: [
-    { vid: '7715382671928829056', title: '第一次来俄罗斯，被陌生人邀请去家里住？ #俄罗斯旅游 #拉在路上 #拉宏徒步计划 #2026旅途故事大赏 #旅游', author: '拉宏（出使西域版）', stats: { like: 2028621, reply: 22283, favorite: 358564 } },
+    { vid: '7717640780903285385', title: '那我这辈子没白活#赛里木湖 #猎空舞 #转场 #旅游 #卡点', author: '蟹二人', stats: { like: 99869, reply: 618, favorite: 5467 } },
   ],
   general: [
-    { vid: '7716134706361748772', title: '北饭南调 愿每一份远方的牵挂 都能抵达每一个坚守的身旁 #北饭南调 #抖音非遗嘉年华 #抖音非遗计划', author: '北范南调', stats: { like: 2870282, reply: 82788, favorite: 158179 } },
-    { vid: '7717247734680868465', title: '魔王视角👀 #TeamSpirit #CS2 #PGL新加坡Major', author: 'Team Spirit', stats: { like: 314981, reply: 1258, favorite: 42628 } },
-    { vid: '7715778321786640802', title: '小时候漂亮姐姐都这样儿#非主流时代 #早期DV回忆杀', author: '知知.', stats: { like: 29991, reply: 1870, favorite: 12480 } },
+    { vid: '7716134706361748772', title: '北饭南调 愿每一份远方的牵挂 都能抵达每一个坚守的身旁 #北饭南调 #抖音非遗嘉年华 #抖音非遗计划', author: '北范南调', stats: { like: 3011707, reply: 85595, favorite: 170219 } },
+    { vid: '7716417188123353829', title: '严苛的训练几乎要了我的命#东北学生的风雨无阻 #雪人 #滑冰⛸️', author: '雾蒽', stats: { like: 24690, reply: 2332, favorite: 35392 } },
+    { vid: '7717640780903285385', title: '那我这辈子没白活#赛里木湖 #猎空舞 #转场 #旅游 #卡点', author: '蟹二人', stats: { like: 99869, reply: 618, favorite: 5467 } },
   ],
 };
 
