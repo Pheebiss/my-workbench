@@ -2266,37 +2266,37 @@ const VIDEO_CATEGORIES = [
 ];
 
 // B站兜底数据（由 GitHub Actions 每日自动更新，真实排行榜视频，每类3个，随机展示1个，均可播放）
-// 最后更新: 2026-12-19 01:06:49
+// 最后更新: 2026-12-20 00:38:55
 const FALLBACK_BILI_VIDEOS = {
   beauty: [
-    { bvid: 'BV1NgUez5E6U', title: '当讨好型人格的你遇到班味化妆师', author: '笑莓莓', pic: '//i0.hdslb.com/bfs/archive/3dfa44c73fdbbf745e1815c195f42cbcb426f543.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
-    { bvid: 'BV183mRzgEAj', title: '谁懂小S的美貌！自信和自卑，可以在一个人身上共存吗？丨仿妆唠嗑ep3', author: '黑娃儿终空', pic: '//i1.hdslb.com/bfs/archive/c1729fe45161192c4199f845c1017490dabb32d1.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
-    { bvid: '', title: '毛戈平的化妆课', author: '大渔大师课', pic: 'https://archive.biliimg.com/bfs/archive/746ddede613a89824efe59abe51c61460de8c3f2.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
+    { bvid: 'BV1kcUvzuEuW', title: '“雨爱，但是冻雨”', author: '十五的月亮廿九圆', pic: 'https://i0.hdslb.com/bfs/archive/33deed6b1380d5d0d81e7ebfe3282fc4ae33aec8.jpg', stats: { like: 453989, reply: 14318, favorite: 83895 } },
+    { bvid: 'BV1oxmZz4EPL', title: '苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随', author: '时命AIGC', pic: 'https://i2.hdslb.com/bfs/archive/c6bf33efb58eb9059707176b305e711d96709739.jpg', stats: { like: 389346, reply: 11014, favorite: 146545 } },
+    { bvid: 'BV1XAmRz1EQy', title: '《我家闹人了》', author: 'Flicker2045', pic: 'https://i1.hdslb.com/bfs/archive/9f06e4c920006acc33ecef2297235c25939e0bcb.jpg', stats: { like: 416789, reply: 6129, favorite: 115619 } },
   ],
   fashion: [
-    { bvid: 'BV1xbUYzGEv9', title: '冰冰今日穿搭', author: '喜欢凡舒和冰冰的小备', pic: '//i1.hdslb.com/bfs/archive/e0483db3d17288c1066031ef1cf29dac1a4806fb.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
-    { bvid: 'BV1D6UezXEYy', title: '163/130！ 微胖基础实用不挑人冬季穿搭！！', author: '帆帆吃饱啦', pic: '//i1.hdslb.com/bfs/archive/f336a04a27e5a0859e0f32892cfbc829b3ebc276.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
-    { bvid: '', title: '时尚穿搭-底层逻辑与公式', author: '认知终结者-老景', pic: 'https://archive.biliimg.com/bfs/archive/2d54b130298be54a4d4f9d676f577c42e478c6a8.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
+    { bvid: 'BV1hnUvzxEsk', title: '衣服搭配不上？衣橱混乱？冬季胶囊衣橱给你解决！300套look浓缩出的男生胶囊衣橱！纯焚决！', author: '大呸湿', pic: '//i2.hdslb.com/bfs/archive/4f3d6491fe444100d8ba120df0d05648fd776699.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
+    { bvid: 'BV1pGWX6EEaL', title: '【Introduction to invisible underwear｜見えない下着のご紹介見えない下着のご紹介｜अदृश्य अंडरवियर का परि', author: '外卖优惠券君-', pic: '//i2.hdslb.com/bfs/archive/8d6015bda9b2753537524b7385f2c96ee0b17001.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
+    { bvid: 'BV1jQUvzNE2r', title: 'COSER以打底裤穿搭呈现换弹主题，角色演绎真有意思！', author: 'Alexa_rose', pic: '//i1.hdslb.com/bfs/archive/7ccac78455e0e5c44a43854a94b55b5fc5b5ed56.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
   ],
   game: [
-    { bvid: 'BV1GwUPzuE2a', title: '“起初人们以为只是一场普通的雪...”', author: '唯美风景线', pic: 'https://i0.hdslb.com/bfs/archive/9306634853aa80454a20f97c3b4f1cbc644efc56.jpg', stats: { like: 326076, reply: 12770, favorite: 38132 } },
-    { bvid: 'BV1XAmRz1EQy', title: '《我家闹人了》', author: 'Flicker2045', pic: 'https://i1.hdslb.com/bfs/archive/9f06e4c920006acc33ecef2297235c25939e0bcb.jpg', stats: { like: 283709, reply: 4169, favorite: 78522 } },
-    { bvid: 'BV1oxmZz4EPL', title: '苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随', author: '时命AIGC', pic: 'https://i2.hdslb.com/bfs/archive/c6bf33efb58eb9059707176b305e711d96709739.jpg', stats: { like: 241442, reply: 7659, favorite: 90952 } },
+    { bvid: 'BV1kcUvzuEuW', title: '“雨爱，但是冻雨”', author: '十五的月亮廿九圆', pic: 'https://i0.hdslb.com/bfs/archive/33deed6b1380d5d0d81e7ebfe3282fc4ae33aec8.jpg', stats: { like: 453989, reply: 14318, favorite: 83895 } },
+    { bvid: 'BV1oxmZz4EPL', title: '苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随', author: '时命AIGC', pic: 'https://i2.hdslb.com/bfs/archive/c6bf33efb58eb9059707176b305e711d96709739.jpg', stats: { like: 389346, reply: 11014, favorite: 146545 } },
+    { bvid: 'BV1XAmRz1EQy', title: '《我家闹人了》', author: 'Flicker2045', pic: 'https://i1.hdslb.com/bfs/archive/9f06e4c920006acc33ecef2297235c25939e0bcb.jpg', stats: { like: 416789, reply: 6129, favorite: 115619 } },
   ],
   travel: [
-    { bvid: 'BV1GwUPzuE2a', title: '“起初人们以为只是一场普通的雪...”', author: '唯美风景线', pic: 'https://i0.hdslb.com/bfs/archive/9306634853aa80454a20f97c3b4f1cbc644efc56.jpg', stats: { like: 326076, reply: 12770, favorite: 38132 } },
-    { bvid: 'BV1XAmRz1EQy', title: '《我家闹人了》', author: 'Flicker2045', pic: 'https://i1.hdslb.com/bfs/archive/9f06e4c920006acc33ecef2297235c25939e0bcb.jpg', stats: { like: 283709, reply: 4169, favorite: 78522 } },
-    { bvid: 'BV1oxmZz4EPL', title: '苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随', author: '时命AIGC', pic: 'https://i2.hdslb.com/bfs/archive/c6bf33efb58eb9059707176b305e711d96709739.jpg', stats: { like: 241442, reply: 7659, favorite: 90952 } },
+    { bvid: 'BV1kcUvzuEuW', title: '“雨爱，但是冻雨”', author: '十五的月亮廿九圆', pic: 'https://i0.hdslb.com/bfs/archive/33deed6b1380d5d0d81e7ebfe3282fc4ae33aec8.jpg', stats: { like: 453989, reply: 14318, favorite: 83895 } },
+    { bvid: 'BV1oxmZz4EPL', title: '苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随', author: '时命AIGC', pic: 'https://i2.hdslb.com/bfs/archive/c6bf33efb58eb9059707176b305e711d96709739.jpg', stats: { like: 389346, reply: 11014, favorite: 146545 } },
+    { bvid: 'BV1XAmRz1EQy', title: '《我家闹人了》', author: 'Flicker2045', pic: 'https://i1.hdslb.com/bfs/archive/9f06e4c920006acc33ecef2297235c25939e0bcb.jpg', stats: { like: 416789, reply: 6129, favorite: 115619 } },
   ],
   general: [
-    { bvid: 'BV1ANQqBTEVU', title: '2026网络最好听100首热门歌曲，每一首都好听 🎧', author: '那首你最爱的歌谣啊', pic: '//i0.hdslb.com/bfs/archive/c3ba106604affe3e5ff608af7cf62b3d318243eb.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
-    { bvid: 'BV1SXCtzXEh6', title: '2026年最新热门DJ歌曲！', author: '那首你最爱的歌谣啊', pic: '//i2.hdslb.com/bfs/archive/7557b0053872290556c280c2f99d6aef1e9e923c.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
-    { bvid: 'BV1sb1Wz6EnJ', title: '【分P播放】华语乐坛神仙打架大合集200首，从诸神之战到传唱经典，每一首都是当年屠榜王炸/母带音质回忆杀', author: '音乐可滴答', pic: '//i0.hdslb.com/bfs/archive/d5aeb5aa49d040668923dfc9aeab044ddb4d38e4.jpg', stats: { like: 0, reply: 0, favorite: 0 } },
+    { bvid: 'BV1kcUvzuEuW', title: '“雨爱，但是冻雨”', author: '十五的月亮廿九圆', pic: 'https://i0.hdslb.com/bfs/archive/33deed6b1380d5d0d81e7ebfe3282fc4ae33aec8.jpg', stats: { like: 453989, reply: 14318, favorite: 83895 } },
+    { bvid: 'BV1oxmZz4EPL', title: '苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随', author: '时命AIGC', pic: 'https://i2.hdslb.com/bfs/archive/c6bf33efb58eb9059707176b305e711d96709739.jpg', stats: { like: 389346, reply: 11014, favorite: 146545 } },
+    { bvid: 'BV1XAmRz1EQy', title: '《我家闹人了》', author: 'Flicker2045', pic: 'https://i1.hdslb.com/bfs/archive/9f06e4c920006acc33ecef2297235c25939e0bcb.jpg', stats: { like: 416789, reply: 6129, favorite: 115619 } },
   ],
 };
 
 // 抖音兜底数据（由 GitHub Actions 每日自动更新，真实热门视频，每类3个，随机展示1个）
-// 最后更新: 2026-12-19 01:07:13
+// 最后更新: 2026-12-20 00:39:18
 const FALLBACK_DOUYIN_VIDEOS = {
   beauty: [
     { vid: '7712885512944905723', title: '#李钟硕新剧 #始于颜值陷于演技 #柔刚并济的角色魅力', author: '糖糖爱熬夜', stats: { like: 19307, reply: 870, favorite: 3811 } },
@@ -2305,15 +2305,15 @@ const FALLBACK_DOUYIN_VIDEOS = {
     { vid: '7720110788517778020', title: '来吧 展示#御姐ootd穿搭 #反差感性冷淡风 #御姐纯欲风 #去海口群众拍人生照片 #酒吧c位高光时刻', author: '陈芊恩', stats: { like: 6272, reply: 25, favorite: 2062 } },
   ],
   game: [
-    { vid: '7718469725487103652', title: 'muse直出 #氛围感背影杀 #理光直出 #御姐ootd穿搭 #索尼拍照 #黑色系御姐穿搭', author: '邬泽雨网络电竞工作室', stats: { like: 2496, reply: 23, favorite: 1685 } },
+    { vid: '7719006276445825395', title: '小游戏#趣味游戏 #考验眼力#脑力开发 #小游戏', author: '辛比', stats: { like: 1026, reply: 172, favorite: 6 } },
   ],
   travel: [
     { vid: '7720110063952829798', title: '有缘人厦门篇@新的一 #有缘人 #日常vlog #有缘人原创音乐计划', author: '新的惩罚', stats: { like: 22044, reply: 261, favorite: 1738 } },
   ],
   general: [
-    { vid: '7720454792039978587', title: '🍎积金千两不如添丁一口🧧 孙子是爷爷奶奶的软肋🫢 有昐头！哪怕累成牛都高兴都值得！这就是人类的传承和生命的延续！    ', author: '任我行', stats: { like: 24321, reply: 6756, favorite: 58745 } },
-    { vid: '7718607725123315683', title: '我的十年，天蹦开局，从男孩走向男人，来时的路很苦，他们都想看我输，可我偏偏要赢给他们看。#婚姻感悟 #记录真实生活 #普', author: '标哥 标嫂', stats: { like: 108325, reply: 7162, favorite: 11746 } },
-    { vid: '7719024156200750351', title: '伊朗开打美军基地 重型导弹无人机齐射科威特#伊朗 #美军基地', author: '越城融媒', stats: { like: 35100, reply: 3742, favorite: 1448 } },
+    { vid: '7720846399898602486', title: '媽咪在哪裡？ #女儿  #媽咪  #不見了', author: '速速帶橘', stats: { like: 21970, reply: 1475, favorite: 57141 } },
+    { vid: '7720182735911271289', title: '真有吗？ #父子搞笑日常对话 #搞笑父子 #评论区留言 #熊孩子', author: '关争（家有逆子）', stats: { like: 30027, reply: 3574, favorite: 38158 } },
+    { vid: '7720051417378266810', title: '暴雪之夜的邂逅，是属于他们的浪漫开始#赵今麦#吴磊#在暴雪时分', author: '小静追剧', stats: { like: 1904, reply: 11510, favorite: 22 } },
   ],
 };
 
