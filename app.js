@@ -2266,43 +2266,43 @@ const VIDEO_CATEGORIES = [
 ];
 
 // B站兜底数据（由 GitHub Actions 每日自动更新，真实排行榜视频，每类3个，随机展示1个，均可播放）
-// 最后更新: 2026-12-26 02:09:04
+// 最后更新: 2026-12-27 01:19:04
 const FALLBACK_BILI_VIDEOS = {
   beauty: [
-    { bvid: 'BV1EjoXYwECL', title: '“请宿主做好准备”', author: 'Doki蟹泥泥', pic: 'https://i2.hdslb.com/bfs/archive/0492e08433ed30dae978dcfdbbbc656b3f949ccf.jpg', stats: { like: 382222, reply: 1025, favorite: 39608 } },
-    { bvid: 'BV1gwXrYMELR', title: '【小马宝莉｜海妖三姐妹】Abracadabra', author: 'llSHEEP-羊ll', pic: 'https://i1.hdslb.com/bfs/archive/41249f7252d92d08bcc74557315064cd397b249a.jpg', stats: { like: 291214, reply: 813, favorite: 64753 } },
-    { bvid: 'BV13uQrYzEMW', title: '眼睛不好请捐给有需要的人', author: '幺玖伍195', pic: 'https://i0.hdslb.com/bfs/archive/efea293810ad4f06305b0122050efd441167b656.jpg', stats: { like: 267287, reply: 2323, favorite: 9345 } },
+    { bvid: 'BV1EjoXYwECL', title: '“请宿主做好准备”', author: 'Doki蟹泥泥', pic: 'https://i2.hdslb.com/bfs/archive/0492e08433ed30dae978dcfdbbbc656b3f949ccf.jpg', stats: { like: 382221, reply: 1025, favorite: 39608 } },
+    { bvid: 'BV1gwXrYMELR', title: '【小马宝莉｜海妖三姐妹】Abracadabra', author: 'llSHEEP-羊ll', pic: 'https://i1.hdslb.com/bfs/archive/41249f7252d92d08bcc74557315064cd397b249a.jpg', stats: { like: 291216, reply: 813, favorite: 64751 } },
+    { bvid: 'BV13uQrYzEMW', title: '眼睛不好请捐给有需要的人', author: '幺玖伍195', pic: 'https://i0.hdslb.com/bfs/archive/efea293810ad4f06305b0122050efd441167b656.jpg', stats: { like: 267286, reply: 2323, favorite: 9345 } },
   ],
   fashion: [
-    { bvid: 'BV1oWXNYjEr8', title: '意想不到的转场也是被我拍上了…', author: '白昼小熊', pic: 'https://i1.hdslb.com/bfs/archive/ee69586f135f37b0539b0da3f1ec96b42640c3a9.jpg', stats: { like: 222546, reply: 470, favorite: 33157 } },
-    { bvid: 'BV1UsoWYAEDX', title: '可露丽风？昭和冷漠萝莉？直井怜REI穿搭灵感2.0来了！', author: 'the_Adrianaloh', pic: 'https://i1.hdslb.com/bfs/archive/369ed9ae8c6d0a1c99db5e2b940404dbf0f97d0f.jpg', stats: { like: 91110, reply: 479, favorite: 26035 } },
-    { bvid: 'BV1pEZhY5EsD', title: '「水水」猫猫先起跳再说！', author: '彼岸的水坑-', pic: 'https://i2.hdslb.com/bfs/archive/650c8d6d5237c811fd39e875c545c2786f8cfd8e.jpg', stats: { like: 87323, reply: 305, favorite: 22427 } },
+    { bvid: 'BV1oWXNYjEr8', title: '意想不到的转场也是被我拍上了…', author: '白昼小熊', pic: 'https://i1.hdslb.com/bfs/archive/ee69586f135f37b0539b0da3f1ec96b42640c3a9.jpg', stats: { like: 222548, reply: 470, favorite: 33155 } },
+    { bvid: 'BV1UsoWYAEDX', title: '可露丽风？昭和冷漠萝莉？直井怜REI穿搭灵感2.0来了！', author: 'the_Adrianaloh', pic: 'https://i1.hdslb.com/bfs/archive/369ed9ae8c6d0a1c99db5e2b940404dbf0f97d0f.jpg', stats: { like: 91111, reply: 479, favorite: 26034 } },
+    { bvid: 'BV1pEZhY5EsD', title: '「水水」猫猫先起跳再说！', author: '彼岸的水坑-', pic: 'https://i2.hdslb.com/bfs/archive/650c8d6d5237c811fd39e875c545c2786f8cfd8e.jpg', stats: { like: 87324, reply: 305, favorite: 22427 } },
   ],
   game: [
-    { bvid: 'BV1GyZYYNErW', title: '我的世界克苏鲁全集：一口气看完', author: '这名玩家', pic: 'https://i1.hdslb.com/bfs/archive/1aa8b3a330458604faf74604d29cf3520983644c.jpg', stats: { like: 358991, reply: 3104, favorite: 761860 } },
-    { bvid: 'BV1eqZJYaESc', title: '“我花了5年一个人做的独立像素游戏4月17日就要上线啦！”', author: '换影循迹官方', pic: 'https://i2.hdslb.com/bfs/archive/622e3d9a5d3dd5bbe81eaf137a5adacf5597d432.jpg', stats: { like: 694287, reply: 4633, favorite: 129710 } },
-    { bvid: 'BV16io9YTEqH', title: '《崩坏：星穹铁道》动画短片：「那安息的长夜」', author: '崩坏星穹铁道', pic: 'https://i2.hdslb.com/bfs/archive/e1cf64a913adfc4f5270eb8d433fef3fa8ccc6ea.jpg', stats: { like: 519794, reply: 29521, favorite: 184145 } },
+    { bvid: 'BV1GyZYYNErW', title: '我的世界克苏鲁全集：一口气看完', author: '这名玩家', pic: 'https://i1.hdslb.com/bfs/archive/1aa8b3a330458604faf74604d29cf3520983644c.jpg', stats: { like: 359051, reply: 3106, favorite: 761889 } },
+    { bvid: 'BV1eqZJYaESc', title: '“我花了5年一个人做的独立像素游戏4月17日就要上线啦！”', author: '换影循迹官方', pic: 'https://i2.hdslb.com/bfs/archive/622e3d9a5d3dd5bbe81eaf137a5adacf5597d432.jpg', stats: { like: 694288, reply: 4633, favorite: 129704 } },
+    { bvid: 'BV16io9YTEqH', title: '《崩坏：星穹铁道》动画短片：「那安息的长夜」', author: '崩坏星穹铁道', pic: 'https://i2.hdslb.com/bfs/archive/e1cf64a913adfc4f5270eb8d433fef3fa8ccc6ea.jpg', stats: { like: 519808, reply: 29522, favorite: 184146 } },
   ],
   travel: [
-    { bvid: 'BV1LmSNzJEdQ', title: '微光原创寓言·古埃及系列｜替法老疼的人', author: '微光丨Glimmer', pic: 'https://i1.hdslb.com/bfs/archive/acea73eab8b4302d885dca1105c417f5b20b5ba7.jpg', stats: { like: 448190, reply: 6570, favorite: 189055 } },
-    { bvid: 'BV1ZfUDzyEtU', title: '《猫咪代码开源》', author: '龙馍馍', pic: 'https://i1.hdslb.com/bfs/archive/2970298c2d2c726003a9ea7526267f1ce4994a19.jpg', stats: { like: 477296, reply: 8433, favorite: 111665 } },
-    { bvid: 'BV1u7UQzYEuc', title: '群像的背后是更伟大的群像。', author: 'Coser小烨清', pic: 'https://i1.hdslb.com/bfs/archive/0d7c9b2f3ba06195d475f633bf175a1e33750361.jpg', stats: { like: 491244, reply: 5881, favorite: 82958 } },
+    { bvid: 'BV1ZfSszkEgj', title: '2027春晚小品《心病》- 烂梗篇', author: '正橘级', pic: 'https://i1.hdslb.com/bfs/archive/47325f1c7f0b92c7075af362bd09a4e63fdf0f6f.jpg', stats: { like: 560243, reply: 10903, favorite: 192396 } },
+    { bvid: 'BV1ZfUDzyEtU', title: '《猫咪代码开源》', author: '龙馍馍', pic: 'https://i1.hdslb.com/bfs/archive/2970298c2d2c726003a9ea7526267f1ce4994a19.jpg', stats: { like: 564597, reply: 10107, favorite: 133128 } },
+    { bvid: 'BV1u7UQzYEuc', title: '群像的背后是更伟大的群像。', author: 'Coser小烨清', pic: 'https://i1.hdslb.com/bfs/archive/0d7c9b2f3ba06195d475f633bf175a1e33750361.jpg', stats: { like: 572318, reply: 6257, favorite: 99293 } },
   ],
   general: [
-    { bvid: 'BV1LmSNzJEdQ', title: '微光原创寓言·古埃及系列｜替法老疼的人', author: '微光丨Glimmer', pic: 'https://i1.hdslb.com/bfs/archive/acea73eab8b4302d885dca1105c417f5b20b5ba7.jpg', stats: { like: 448190, reply: 6570, favorite: 189055 } },
-    { bvid: 'BV1ZfUDzyEtU', title: '《猫咪代码开源》', author: '龙馍馍', pic: 'https://i1.hdslb.com/bfs/archive/2970298c2d2c726003a9ea7526267f1ce4994a19.jpg', stats: { like: 477296, reply: 8433, favorite: 111665 } },
-    { bvid: 'BV1u7UQzYEuc', title: '群像的背后是更伟大的群像。', author: 'Coser小烨清', pic: 'https://i1.hdslb.com/bfs/archive/0d7c9b2f3ba06195d475f633bf175a1e33750361.jpg', stats: { like: 491244, reply: 5881, favorite: 82958 } },
+    { bvid: 'BV1ZfSszkEgj', title: '2027春晚小品《心病》- 烂梗篇', author: '正橘级', pic: 'https://i1.hdslb.com/bfs/archive/47325f1c7f0b92c7075af362bd09a4e63fdf0f6f.jpg', stats: { like: 560243, reply: 10903, favorite: 192396 } },
+    { bvid: 'BV1ZfUDzyEtU', title: '《猫咪代码开源》', author: '龙馍馍', pic: 'https://i1.hdslb.com/bfs/archive/2970298c2d2c726003a9ea7526267f1ce4994a19.jpg', stats: { like: 564597, reply: 10107, favorite: 133128 } },
+    { bvid: 'BV1u7UQzYEuc', title: '群像的背后是更伟大的群像。', author: 'Coser小烨清', pic: 'https://i1.hdslb.com/bfs/archive/0d7c9b2f3ba06195d475f633bf175a1e33750361.jpg', stats: { like: 572318, reply: 6257, favorite: 99293 } },
   ],
 };
 
 // 抖音兜底数据（由 GitHub Actions 每日自动更新，真实热门视频，每类3个，随机展示1个）
-// 最后更新: 2026-12-26 02:09:26
+// 最后更新: 2026-12-27 01:19:29
 const FALLBACK_DOUYIN_VIDEOS = {
   beauty: [
     { vid: '7721737384483638592', title: '#随手拍的快乐时刻 #穿着睡衣化妆 #ins可爱贴甜妹特效 #宅家自拍照 #生活碎片分享', author: '汀汀🍋', stats: { like: 4682, reply: 444, favorite: 1981 } },
   ],
   fashion: [
-    { vid: '7722379390952679865', title: '遇到顾客想退衣服，就这样#高品质女装 #扬中恒巧艺 #新中式穿搭 #扬中女装 #扬中宝藏女装店', author: '扬中市恒巧艺羊绒衫', stats: { like: 353, reply: 3, favorite: 3 } },
+    { vid: '7723444582327967354', title: '专门发给你看的#马甲线 #腰 #扭一扭 #卡点舞 #辣妹穿搭分享', author: '牛肉丸', stats: { like: 91079, reply: 150, favorite: 4190 } },
   ],
   game: [
     { vid: '7719006276445825395', title: '小游戏#趣味游戏 #考验眼力#脑力开发 #小游戏', author: '辛比', stats: { like: 1026, reply: 172, favorite: 6 } },
@@ -2311,9 +2311,9 @@ const FALLBACK_DOUYIN_VIDEOS = {
     { vid: '7720594893173559778', title: '在俄罗斯遇到突发状况，被好心人带回家吃饭 终于到欧洲了！拉在路上正式完结 #2026最值得打卡的机位#2026旅途故事大', author: '拉宏', stats: { like: 851975, reply: 12487, favorite: 139006 } },
   ],
   general: [
-    { vid: '7720934502630036918', title: '下雪天唯一开心的人，小朋友和不上班的人❄️#下雪天孩子的快乐', author: '小韩☪️', stats: { like: 253007, reply: 8110, favorite: 112682 } },
-    { vid: '7723233765924932864', title: '不穿秋裤真的伤关节吗？膝盖是跑坏的还是坐坏的？生病为什么不建议静养？日常如何养护关节？#抖来聊聊  #视频播客扶持计划 ', author: '主持人百克力（家庭健康局）', stats: { like: 40946, reply: 2048, favorite: 37673 } },
-    { vid: '7722815678974045430', title: '我再也不愿见你在27年疲惫 只盼新的一年你薪水涨几十倍 爱情事业通通都顺风顺水～', author: '小魚干', stats: { like: 30476, reply: 1220, favorite: 39407 } },
+    { vid: '7722822937224889850', title: '把我吃了吧#小吃货的迷惑行为 #馋嘴娃', author: '王二允', stats: { like: 34419, reply: 3812, favorite: 165265 } },
+    { vid: '7723444582327967354', title: '专门发给你看的#马甲线 #腰 #扭一扭 #卡点舞 #辣妹穿搭分享', author: '牛肉丸', stats: { like: 91079, reply: 150, favorite: 4190 } },
+    { vid: '7722862316136698560', title: '整部剧最经典的片段', author: '前程似锦℡', stats: { like: 10650, reply: 1732, favorite: 1190 } },
   ],
 };
 
